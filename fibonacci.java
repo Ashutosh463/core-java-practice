@@ -13,6 +13,6 @@ class fibonacci {
             a = temp;
             i++;
         }
-        System.out.println(b);
+        System.out.println(b + " ");
     }
 }
